@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Slowly RTE",
+  "description": "Script that allows Slowly to have a rich text editor.",
+  "version": "1.0",
+  "content_scripts": [
+    {
+      "matches": ["https://web.slowly.app/*/*"],
+      "js": ["browser-polyfill.js", "marked.js", "content.js"],
+      "css": ["style.css"]
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "omininola@coisa.eu"
+    }
+  }
+}

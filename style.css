@@ -1,0 +1,8 @@
+#letterWrittingArea {
+    display: flex;
+    gap: .4rem;
+}
+
+#previewTextareaId {
+    word-break: break-all;
+}
